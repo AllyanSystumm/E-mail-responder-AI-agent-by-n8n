@@ -13,4 +13,5 @@ This helps automate routine email replies using AI.
 - AI‑generated professional replies  
 - Replies sent back as Gmail thread replies  
 
-![Uploading Screenshot from 2026-03-13 23-10-13.png…]()
+<img width="1815" height="976" alt="Screenshot from 2026-03-13 23-10-13" src="https://github.com/user-attachments/assets/49ce91bd-d65e-4fe8-a793-e123f570db4e" />
+
